@@ -1917,7 +1917,7 @@ static inline VkFFTResult setConfigurationVkFFT(VkFFTApplication* app, VkFFTConf
     for (pfUINT i = 0; i < app->configuration.FFTdim; i++) {
         if (inputLaunchConfiguration.groupedBatch[i] != 0)	app->configuration.groupedBatch[i] = inputLaunchConfiguration.groupedBatch[i];
     }
-	if (inputLaunchConfiguration.optimizePow2StridesTempBuffer != 0)	app->configuration.optimizePow2StridesTempBuffer = inputLaunchConfiguration.optimizePow2StridesTempBuffer;
+	app->configuration.optimizePow2StridesTempBuffer = inputLaunchConfiguration.optimizePow2StridesTempBuffer;
 	app->configuration.inStridePadTempBuffer = 32768;
 	if (inputLaunchConfiguration.inStridePadTempBuffer != 0)	app->configuration.inStridePadTempBuffer = inputLaunchConfiguration.inStridePadTempBuffer;
 	app->configuration.outStridePadTempBuffer = 32768 + 64;
