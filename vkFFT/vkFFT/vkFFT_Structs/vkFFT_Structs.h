@@ -324,7 +324,7 @@ typedef struct {
 #if(VKFFT_BACKEND==0)
 	VkDeviceMemory tempBufferDeviceMemory;//Filled at app creation
 	VkCommandBuffer* commandBuffer;//Filled at app execution
-	VkMemoryBarrier* memory_barrier;//Filled at app creation
+	VkMemoryBarrier memory_barrier;//Filled at app execution
 #elif(VKFFT_BACKEND==1)
 	cudaEvent_t* stream_event;//Filled at app creation
 	pfUINT streamCounter;//Filled at app creation
