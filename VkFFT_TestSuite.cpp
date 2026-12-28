@@ -1034,7 +1034,7 @@ int main(int argc, char* argv[])
 		}
 		for (uint64_t i = 0; i < 9; i++) {
 #if((VKFFT_BACKEND>0) || (VK_API_VERSION == 10))
-			if (i == 2) i++;
+			if (i == 2) continue;
 #endif
 			VkFFTResult resFFT = launchVkFFT(&vkGPU, i, file_output, output, 0);
 			if (resFFT != VKFFT_SUCCESS) return resFFT;
